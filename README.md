@@ -13,7 +13,7 @@ Ruby binding for Apple's Natural Language framework on macOS / Apple Silicon. Ca
 Install from source:
 
 ```bash
-git clone https://github.com/bash0C7/rb-natural-language-mac.git
+git clone https://github.com/minishibakobo/rb-natural-language-mac.git
 cd rb-natural-language-mac
 bundle install
 bundle exec rake compile

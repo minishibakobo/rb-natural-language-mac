@@ -10,12 +10,12 @@ Gem::Specification.new do |spec|
 
   spec.summary = "Ruby binding for Apple Natural Language framework on macOS: detection, tokenization, tagging, sentiment, embeddings"
   spec.description = "Calls Apple NaturalLanguage framework's language detection, tokenization, lexical tagging, sentiment scoring, and sentence/contextual embeddings from Ruby on macOS / Apple Silicon. Built on top of swift_gem."
-  spec.homepage = "https://github.com/bash0C7/rb-natural-language-mac"
+  spec.homepage = "https://github.com/minishibakobo/rb-natural-language-mac"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 4.0"
 
   spec.metadata["homepage_uri"] = spec.homepage
-  spec.metadata["source_code_uri"] = "https://github.com/bash0C7/rb-natural-language-mac"
+  spec.metadata["source_code_uri"] = "https://github.com/minishibakobo/rb-natural-language-mac"
 
   gemspec = File.basename(__FILE__)
   spec.files = IO.popen(%w[git ls-files -z], chdir: __dir__, err: IO::NULL) do |ls|
